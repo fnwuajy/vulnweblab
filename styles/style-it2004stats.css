@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #243954;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.stats-header {
+  background: #243954;
+  border-bottom: 2px solid #1a2b40;
+  padding: 20px;
+}
+
+.stats-logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.stats-logo img {
+  width: 120px;
+  height: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.stats-search {
+  margin: 25px 0;
+}
+
+.stats-search form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stats-search label {
+  font-weight: bold;
+}
+
+.stats-search input {
+  padding: 6px;
+  border: 1px solid #ccc;
+}
+
+.stats-search button {
+  padding: 6px 14px;
+  cursor: pointer;
+  background: white;
+  border: none;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #2f4a6a;
+}
+
+thead {
+  background: #1f3249;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #1a2b40;
+  text-align: left;
+}
+
+.alert {
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #1f3249;
+  border-left: 4px solid #ffc107;
+}
+
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 15px;
+  background: #1a2b40;
+}
